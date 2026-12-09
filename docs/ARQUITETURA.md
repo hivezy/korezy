@@ -18,10 +18,10 @@ Guardará informações que o usuário informar e credenciais de login.
 
 ## Fluxo de Login
 
-Quando o usuário clicar em "Entrar", o aplicativo solicitará confirmação das credenciais, que o backend irá verificar no banco de dados e devolver ao aplicativo a situação daquele momento, podendo não efetuar o login por credenciais erradas ou efetuar o login, indo para o dashboard.
+Quando o usuário clicar em "Entrar", o aplicativo solicitará confirmação das credenciais, que o backend irá verificar no banco de dados e devolver ao aplicativo a situação daquele momento, podendo não efetuar o login por credenciais erradas ou efetuar o login, indo para o dashboard, onde o backend verificará o banco de dados e devolverá a frontend para vizualização, caso não haja dados, o aplicativo mostrará "Inventário inicial pendente".
 
 ## Sessão
 
-As credenciais que serão o ponto da sessão, será linkadas a credencial as informações de cada usuário.
-O tempo de inatividade caso o aplicativo seja fechado, mas execução de 2º plano, será de 3 minutos, encerrando a sessão e solicitando a efetuação do login novamente.
-Se o usuário selecionar "Sair", o aplicativo será desvinculado aquele login, voltando a tela login e aguardando um novo login.
+Após validação das credenciais, o backend criará a sessão vinculada entre aplicativo e banco de dados e entregará um identificador ao aplicativo.
+O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, encerrando a sessão e solicitando a efetuação do login novamente. O aplicativo usará o identificador feito pelo backend no início da sessão para consultar a validade da sessão.
+Se o usuário selecionar "Sair", o aplicativo será desvinculado aquele login, onde o backend invalidará a sessão e o aplicativo apagará o identificador, voltando a tela login e aguardando um novo login.

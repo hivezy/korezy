@@ -14,7 +14,7 @@ Como possíveis atualizações podemos colocar acesso a preços e estoque de mer
 
 ## Primeiro Ciclo
 
-Ao abrir o software o usuário cairá na tela de login para validação pessoal, ao efetuar o login, o sistema deverá se conectar diretamente ao banco de dados e a frontend puxar as informações ilustradas no dashboard, sendo que a primeira vez irá mostrar algo como "Inventário Inicial Pendente" por não ter dados e os indicadores e números serão preenchidos conforme dados disponibilizados, dono da primeira tela após login, com ajuda do backend para cálculos e possíveis formas de melhorar tal gestão, onde o aplicativo solicita os dados, o backend consulta o banco de dados e devolve as informações, onde o sistema mostra no painel. Ao fechar sem selecionar sair o programa e reabri-lo imediatamente, ele abrirá normalmente diretamente no dashboard, mas se reabrir depois de determinado tempo, o usuário deverá fazer o login novamente.
+Ao abrir o software o usuário cairá na tela de login para validação pessoal, ao efetuar o login, o sistema solicitará ao backend uma conexão com o banco de dados, onde será devolvido a frontend puxar as informações ilustradas no dashboard, sendo que a primeira vez irá mostrar algo como "Inventário Inicial Pendente" por não ter dados e os indicadores e números serão preenchidos conforme dados disponibilizados, dono da primeira tela após login, com ajuda do backend para cálculos e possíveis formas de melhorar tal gestão, onde o aplicativo solicita os dados, o backend consulta o banco de dados e devolve as informações, onde o sistema mostra no painel. Ao fechar sem selecionar sair o programa e reabri-lo imediatamente, ele abrirá normalmente diretamente no dashboard, mas se reabrir depois de determinado tempo, o usuário deverá fazer o login novamente.
 O dashboard deverá mostrar o que tem na casa, quais itens estão com estoque crítico, quais itens tiveram maior giro de estoque, a curva ABC realizada pelo software com seus produtos em categorias da curva, entre outras coisas.
 
 ## Critérios de Aceitação do Primeiro Ciclo
@@ -34,7 +34,7 @@ O dashboard deverá mostrar o que tem na casa, quais itens estão com estoque cr
 
 - Mostrar e apresentar que ou o login ou a senha estão erradas;
 - Continuar na tela de login;
-- Mostrar "Esqueceu Login/Senha?" como botão clicável após três digitações erradas para poder refazer a senha ou encontrar o nome correto de login.
+- Mostrar "Esqueceu Login/Senha?" como botão clicável após três digitações erradas.
 
 ### Perda de conexão durante login
 
@@ -46,6 +46,7 @@ O dashboard deverá mostrar o que tem na casa, quais itens estão com estoque cr
 ### Fechar e reabrir
 
 - Se a sessão ainda estiver válida, o aplicativo abre no dashboard;
+- O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, encerrando a sessão e solicitando a efetuação do login novamente.
 - Caso a sessão esteja inválida, volta a tela de login.
 
 ### Selecionar "Sair"
