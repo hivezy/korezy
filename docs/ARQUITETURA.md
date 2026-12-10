@@ -23,5 +23,9 @@ Quando o usuário clicar em "Entrar", o aplicativo solicitará confirmação das
 ## Sessão
 
 Após validação das credenciais, o backend criará a sessão vinculada entre aplicativo e banco de dados e entregará um identificador ao aplicativo.
-O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, encerrando a sessão e solicitando a efetuação do login novamente. O aplicativo usará o identificador feito pelo backend no início da sessão para consultar a validade da sessão.
+O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, a partir da minimização ou fechado completamente, encerrando a sessão e solicitando a efetuação do login novamente. O aplicativo usará o identificador feito pelo backend no início da sessão para consultar a validade da sessão.
 Se o usuário selecionar "Sair", o aplicativo será desvinculado aquele login, onde o backend invalidará a sessão e o aplicativo apagará o identificador, voltando a tela login e aguardando um novo login.
+
+## Estratégia Multiplataforma
+
+Korezy sendo um aplicativo tanto para o Windows, quanto para o Android, será utilizado uma base de código para ambos, reaproveitando as telas e parte da lógica e podendo testar o comportamentoem cada plataforma.

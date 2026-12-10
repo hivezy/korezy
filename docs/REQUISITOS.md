@@ -21,8 +21,8 @@ O dashboard deverá mostrar o que tem na casa, quais itens estão com estoque cr
 
 ### Abrir sem sessão
 
-- Tela de Login, com acesso a criação e efetuação de login;
-- Campos e botões para informar credenciais e selecionar "Entrar" ou "Criar Login".
+- Tela de Login, com acesso a efetuação de login;
+- Campos e botões para informar credenciais e selecionar "Entrar" ou "Criar Login", entrando em suas respectivas telas.
 
 ### Login válido
 
@@ -46,7 +46,7 @@ O dashboard deverá mostrar o que tem na casa, quais itens estão com estoque cr
 ### Fechar e reabrir
 
 - Se a sessão ainda estiver válida, o aplicativo abre no dashboard;
-- O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, encerrando a sessão e solicitando a efetuação do login novamente.
+- O tempo de inatividade caso o aplicativo seja fechado, seja continuando minimizado, rodando em 2º plano ou fechado completamente, será de 180 segundos, a partir da minimização ou fechado completamente, encerrando a sessão e solicitando a efetuação do login novamente.
 - Caso a sessão esteja inválida, volta a tela de login.
 
 ### Selecionar "Sair"
